@@ -1,14 +1,14 @@
 ﻿제3자 구성요소 고지 (Third-party notices)
 
-1) SheetJS Community Edition 0.18.5 (xlsx.full.min.js) — automation\공시지가_대량조회_배포.html 에 내장
+1) SheetJS Community Edition 0.18.5 (xlsx.full.min.js) - automation\공시지가_대량조회_배포.html 에 내장
    Copyright (C) 2013-present SheetJS LLC
    Licensed under the Apache License, Version 2.0 (아래 전문).
    https://sheetjs.com  /  https://git.sheetjs.com/sheetjs/sheetjs
 
-2) 법정동코드 데이터 — automation\공시지가_대량조회_배포.html 에 내장
+2) 법정동코드 데이터 - automation\공시지가_대량조회_배포.html 에 내장
    출처: 행정안전부 법정동코드 (활성 코드 19,979건, 2026-07 기준 내려받기)
 
-3) 브이월드 오픈API (국토교통부 공간정보 오픈플랫폼) — 실행 시 사용자 본인 인증키로 호출, 브이월드 이용약관 적용
+3) 브이월드 오픈API (국토교통부 공간정보 오픈플랫폼) - 실행 시 사용자 본인 인증키로 호출, 브이월드 이용약관 적용
    개별공시지가 속성조회(getIndvdLandPriceAttr) · 토지특성(ladfrlList) · 지오코더(address)
 
 ======================================================================
